@@ -1,0 +1,23 @@
+# Core Data Science
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+
+# Visualization
+matplotlib==3.9.3
+seaborn==0.13.2
+
+# Machine Learning
+scikit-learn==1.6.0
+
+# Jupyter
+jupyter==1.1.1
+notebook==7.3.2
+ipykernel==6.29.5
+
+# PySpark (should match your Spark version 3.5.7)
+pyspark==3.5.3
+
+# Optional: Nice-to-have utilities
+tqdm==4.67.1
+python-dotenv==1.0.1

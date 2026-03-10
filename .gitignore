@@ -1,0 +1,53 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+*.pyc
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Output directories (optional - commit if you want to share results)
+# model_results/
+# visualizations/
+# tableau_exports/
+
+# Data files (never commit large datasets)
+*.csv
+*.parquet
+*.zip
+*.gz
+
+# EXCEPTION: Allow CSV files in tableau_exports folder
+!tableau_exports/
+!tableau_exports/*.csv
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Logs
+*.log
+logs/
+
